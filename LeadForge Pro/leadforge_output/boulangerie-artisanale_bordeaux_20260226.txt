@@ -1,0 +1,125 @@
+======================================================================
+  LEADFORGE PRO — RAPPORT DE CAMPAGNE
+======================================================================
+  Généré le    : 26/02/2026 à 21:29
+  Mot-clé      : boulangerie artisanale
+  Ville        : Bordeaux
+  Durée        : 101 secondes
+----------------------------------------------------------------------
+  RÉSULTATS
+----------------------------------------------------------------------
+  Total leads        : 10
+  Avec email         : 4
+  Emails personnels  : 0
+  Décideurs          : 2
+  Emails IA générés  : 0
+  Score moyen        : 47.0/100
+  Meilleur lead      : Boulangerie Artisanale "La Fabrique Pains et Bricoles" (70/100)
+----------------------------------------------------------------------
+  TEMPS ÉCONOMISÉ
+----------------------------------------------------------------------
+  10 leads × 8 min = 1h 20min économisées
+  Sources utilisées  : Google Places, Pages Jaunes, Google Search
+======================================================================
+
+  10 LEADS TROUVÉS
+
+----------------------------------------------------------------------
+  #01 | Score: 70/100 | Boulangerie Artisanale "La Fabrique Pains et Bricoles"
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 47 Rue du Pas-Saint-Georges, 33000 Bordeaux, France
+  Téléphone   : 05 56 44 84 26
+  Site web    : https://la-fabrique-pains-et-bricoles-bordeaux.eatbu.com/
+  Google      : 4.6/5 (397 avis)
+  Décideur    : Numéro Numéro — responsable
+  Email       : bouchetemmanuel@orange.fr [generic]
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #02 | Score: 70/100 | Maison Lamour Judaïque
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 157 Rue Judaïque, 33000 Bordeaux, France
+  Téléphone   : 05 56 24 90 93
+  Site web    : https://www.maisonlamour.fr/
+  Google      : 4.5/5 (1178 avis)
+  Décideur    : Agriculture Biologique — responsable
+  Email       : administratif@maisonlamour.fr [generic]
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #03 | Score: 45/100 | ANTONE Artisan Boulanger
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 125 Rue de Laseppe, 33000 Bordeaux, France
+  Téléphone   : 05 56 81 94 55
+  Site web    : http://www.boulangerie-antone.com/
+  Google      : 4.6/5 (655 avis)
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #04 | Score: 45/100 | LA BOULANGERIE SAINT-MICHEL
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 49-51 Rue des Faures, 33000 Bordeaux, France
+  Téléphone   : 06 59 78 59 66
+  Site web    : https://www.laboulangerie-saintmichel.com/
+  Google      : 4.5/5 (797 avis)
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #05 | Score: 45/100 | ATELIER LANDRY
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 43 Rue Georges Bonnac, 33000 Bordeaux, France
+  Téléphone   : 06 16 15 14 94
+  Site web    : https://www.facebook.com/atelierlandry/
+  Google      : 4.7/5 (275 avis)
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #06 | Score: 45/100 | GRAIN Boulangerie & Patisserie
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 43 Rue Capdeville, 33000 Bordeaux, France
+  Téléphone   : 05 57 99 44 35
+  Site web    : https://grain-bordeaux.fr/
+  Google      : 4.6/5 (362 avis)
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #07 | Score: 45/100 | De la Farine et des Mains
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 92 Rue Eugène Jacquet, 33000 Bordeaux, France
+  Téléphone   : 05 56 24 99 71
+  Site web    : https://m.facebook.com/De-la-Farine-et-des-Mains-311399065863739/
+  Google      : 4.3/5 (501 avis)
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #08 | Score: 45/100 | Boulangerie Louis Lamour
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 7 Rue Ravez, 33000 Bordeaux, France
+  Téléphone   : 05 57 30 25 43
+  Site web    : http://www.bouloulam.fr/
+  Google      : 4.7/5 (831 avis)
+  Email       : 7@m.iwuku [generic]
+  Sources     : Google Places, Google Search
+----------------------------------------------------------------------
+  #09 | Score: 30/100 | BAG_Bakery Art Gallery - Boulangerie biologique & libre de gluten à Bordeaux
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 24 Rue du Mirail, 33000 Bordeaux, France
+  Téléphone   : 05 56 75 40 81
+  Site web    : http://www.bakeryartgallery.com/
+  Google      : 4.5/5 (675 avis)
+  Sources     : Google Search
+----------------------------------------------------------------------
+  #10 | Score: 30/100 | Maison PERRIN - Bordeaux
+----------------------------------------------------------------------
+  Secteur     : Boulangerie
+  Adresse     : 55-57 Rue Fondaudège, 33000 Bordeaux, France
+  Téléphone   : 05 56 81 58 57
+  Site web    : https://boulangerie-perrin.fr/
+  Google      : 4.3/5 (686 avis)
+  Email       : sainteeulalie@boulangerie-perrin.fr [generic]
+  Sources     : Google Search
+======================================================================
+  Généré par LeadForge Pro
+======================================================================
